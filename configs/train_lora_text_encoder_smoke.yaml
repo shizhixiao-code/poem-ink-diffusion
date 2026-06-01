@@ -1,0 +1,39 @@
+model:
+  pretrained_model_name_or_path: stable-diffusion-v1-5/stable-diffusion-v1-5
+  revision: null
+
+dataset:
+  mode: metadata
+  metadata_path: data/processed/smoke_metadata.csv
+  image_root: outputs/smoke
+  image_column: image
+  caption_column: caption
+  resolution: 256
+  center_crop: true
+  random_flip: false
+
+lora:
+  rank: 4
+  alpha: 4
+  dropout: 0.0
+  train_text_encoder: true
+  text_encoder_rank: 2
+  text_encoder_alpha: 2
+
+training:
+  output_dir: checkpoints/text_encoder_smoke_lora
+  seed: 43
+  train_batch_size: 1
+  gradient_accumulation_steps: 1
+  max_train_steps: 1
+  learning_rate: 0.00008
+  lr_scheduler: constant
+  lr_warmup_steps: 0
+  adam_weight_decay: 0.01
+  max_grad_norm: 1.0
+  mixed_precision: fp16
+  weight_dtype: fp16
+  gradient_checkpointing: true
+  enable_xformers: false
+  checkpointing_steps: 0
+  num_workers: 0

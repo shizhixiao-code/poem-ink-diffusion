@@ -1,0 +1,22 @@
+title: 黄鹤楼送孟浩然之广陵
+poem: 孤帆远影碧空尽，唯见长江天际流。
+
+generation:
+  model_id: stable-diffusion-v1-5/stable-diffusion-v1-5
+  output_dir: outputs/samples
+  style_preset: ink
+  extra_style: "high quality, balanced black and white ink, subtle gray wash"
+  negative_prompt: null
+  lora_path: null
+  lora_scale: 0.85
+  width: 512
+  height: 512
+  num_images: 2
+  num_inference_steps: 35
+  guidance_scale: 7.5
+  seed: 42
+  dtype: auto
+  device: auto
+  enable_xformers: false
+  cpu_offload: false
+  disable_safety_checker: false

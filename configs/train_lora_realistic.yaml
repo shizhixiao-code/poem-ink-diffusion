@@ -1,0 +1,37 @@
+model:
+  pretrained_model_name_or_path: stable-diffusion-v1-5/stable-diffusion-v1-5
+  revision: null
+
+dataset:
+  mode: metadata
+  metadata_path: data/processed/realistic_metadata.parquet
+  image_root: data/processed/realistic_images
+  image_column: image
+  caption_column: caption
+  resolution: 512
+  center_crop: true
+  random_flip: true
+
+lora:
+  rank: 16
+  alpha: 16
+  dropout: 0.05
+  train_text_encoder: false
+
+training:
+  output_dir: checkpoints/realistic_lora
+  seed: 123
+  train_batch_size: 1
+  gradient_accumulation_steps: 4
+  max_train_steps: 1500
+  learning_rate: 0.00008
+  lr_scheduler: cosine
+  lr_warmup_steps: 100
+  adam_weight_decay: 0.01
+  max_grad_norm: 1.0
+  mixed_precision: fp16
+  weight_dtype: fp16
+  gradient_checkpointing: true
+  enable_xformers: false
+  checkpointing_steps: 300
+  num_workers: 0

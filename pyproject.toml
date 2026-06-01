@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poem-ink-diffusion"
+version = "0.1.0"
+description = "Ancient Chinese poem to ink-wash image generation with Stable Diffusion v1.5 and LoRA fine-tuning."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Course Design" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

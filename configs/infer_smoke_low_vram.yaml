@@ -1,0 +1,22 @@
+title: 山居秋暝
+poem: 空山新雨后，天气晚来秋。明月松间照，清泉石上流。
+
+generation:
+  model_id: stable-diffusion-v1-5/stable-diffusion-v1-5
+  output_dir: outputs/smoke
+  style_preset: ink
+  extra_style: "sparse composition"
+  negative_prompt: null
+  lora_path: null
+  lora_scale: 0.85
+  width: 384
+  height: 384
+  num_images: 1
+  num_inference_steps: 20
+  guidance_scale: 9.0
+  seed: 42
+  dtype: fp16
+  device: auto
+  enable_xformers: false
+  cpu_offload: false
+  disable_safety_checker: false

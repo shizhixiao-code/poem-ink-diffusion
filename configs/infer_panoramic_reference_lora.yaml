@@ -1,0 +1,25 @@
+title: 横幅水墨 LoRA
+poem: 清雾远山。
+
+generation:
+  model_id: stable-diffusion-v1-5/stable-diffusion-v1-5
+  output_dir: outputs/panoramic_reference
+  style_preset: panoramic_ink
+  extra_style: "sharp black rocky peaks in foreground, pale distant mountains, minimal monochrome, soft gray wash"
+  negative_prompt: "low quality, blurry, noisy, jpeg artifacts, watermark, website watermark, text, signature, logo, calligraphy, seal, stamp, frame, border, western oil painting, realistic photo, 3d render, anime, cartoon, oversaturated"
+  lora_path: checkpoints/dreambooth_smoke_lora/final
+  lora_scale: 0.75
+  width: 960
+  height: 320
+  num_images: 1
+  num_inference_steps: 34
+  guidance_scale: 8.5
+  scheduler: dpm-karras
+  seed: 20260531
+  dtype: fp16
+  device: auto
+  enable_xformers: false
+  attention_slicing: true
+  vae_slicing: true
+  cpu_offload: false
+  disable_safety_checker: false

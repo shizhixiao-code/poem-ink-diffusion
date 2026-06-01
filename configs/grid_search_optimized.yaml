@@ -1,0 +1,24 @@
+title: 山居秋暝
+poem: 空山新雨后，天气晚来秋。明月松间照，清泉石上流。
+output_dir: outputs/grid_search_optimized
+style_preset: ink
+extra_style: "Song dynasty landscape, elegant composition, moonlight, river, clean borderless paper"
+negative_prompt: null
+width: 512
+height: 512
+guidance_scales: [7.0, 8.5, 10.0]
+num_inference_steps: [24, 32]
+seeds: [43, 2026]
+
+pipeline:
+  model_id: stable-diffusion-v1-5/stable-diffusion-v1-5
+  dtype: fp16
+  device: auto
+  scheduler: dpm-karras
+  lora_path: null
+  lora_scale: 0.85
+  enable_xformers: false
+  attention_slicing: true
+  vae_slicing: true
+  cpu_offload: false
+  disable_safety_checker: false

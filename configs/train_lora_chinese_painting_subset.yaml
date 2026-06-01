@@ -1,0 +1,37 @@
+model:
+  pretrained_model_name_or_path: stable-diffusion-v1-5/stable-diffusion-v1-5
+  revision: null
+
+dataset:
+  mode: metadata
+  metadata_path: data/processed/chinese_painting_subset/metadata.csv
+  image_root: data/processed/chinese_painting_subset/images
+  image_column: image
+  caption_column: caption
+  resolution: 384
+  center_crop: true
+  random_flip: false
+
+lora:
+  rank: 8
+  alpha: 8
+  dropout: 0.05
+  train_text_encoder: false
+
+training:
+  output_dir: checkpoints/chinese_painting_subset_lora
+  seed: 42
+  train_batch_size: 1
+  gradient_accumulation_steps: 2
+  max_train_steps: 120
+  learning_rate: 0.0001
+  lr_scheduler: cosine
+  lr_warmup_steps: 10
+  adam_weight_decay: 0.01
+  max_grad_norm: 1.0
+  mixed_precision: fp16
+  weight_dtype: fp16
+  gradient_checkpointing: true
+  enable_xformers: false
+  checkpointing_steps: 60
+  num_workers: 0

@@ -1,0 +1,25 @@
+title: 山居秋暝
+poem: 空山新雨后，天气晚来秋。明月松间照，清泉石上流。
+
+generation:
+  model_id: stable-diffusion-v1-5/stable-diffusion-v1-5
+  output_dir: outputs/realistic
+  style_preset: realistic
+  extra_style: "fine art landscape painting, natural mountains after rain, moonlit pine forest, river, visible brush texture"
+  negative_prompt: "low quality, blurry, noisy, watermark, text, signature, logo, anime, cartoon, deformed, oversaturated"
+  lora_path: null
+  lora_scale: 0.8
+  width: 512
+  height: 512
+  num_images: 1
+  num_inference_steps: 30
+  guidance_scale: 7.5
+  scheduler: dpm-karras
+  seed: 123
+  dtype: fp16
+  device: auto
+  enable_xformers: false
+  attention_slicing: true
+  vae_slicing: true
+  cpu_offload: false
+  disable_safety_checker: false

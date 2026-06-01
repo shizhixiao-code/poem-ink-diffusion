@@ -1,0 +1,25 @@
+title: 精品水墨生成
+poem: 浔阳江头夜送客，枫叶荻花秋瑟瑟。主人下马客在船，举酒欲饮无管弦。
+
+generation:
+  model_id: stable-diffusion-v1-5/stable-diffusion-v1-5
+  output_dir: outputs/beauty
+  style_preset: master_ink
+  extra_style: null
+  negative_prompt: "text, Chinese characters, calligraphy, inscription, poem text, handwriting, signature, watermark, logo, red stamp, black stamp, artist seal, seal mark, border, frame, colorful painting, blue mountains, green mountains, oversaturated red, low quality, blurry, noisy, flat gray blobs, plastic gradient, icon-like birds, sticker-like tree, cartoon, anime, 3d render, photorealistic photo"
+  lora_path: checkpoints/chinese_painting_subset_lora/final
+  lora_scale: 0.25
+  width: 768
+  height: 448
+  num_images: 1
+  num_inference_steps: 38
+  guidance_scale: 8.0
+  scheduler: dpm-karras
+  seed: 20260601
+  dtype: fp16
+  device: auto
+  enable_xformers: false
+  attention_slicing: true
+  vae_slicing: true
+  cpu_offload: false
+  disable_safety_checker: false

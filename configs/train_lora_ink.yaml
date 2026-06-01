@@ -1,0 +1,42 @@
+model:
+  pretrained_model_name_or_path: stable-diffusion-v1-5/stable-diffusion-v1-5
+  revision: null
+
+dataset:
+  mode: metadata
+  metadata_path: data/processed/ink_metadata.csv
+  image_root: data/processed/ink_images
+  image_column: image
+  caption_column: caption
+  resolution: 512
+  center_crop: true
+  random_flip: true
+
+lora:
+  rank: 8
+  alpha: 8
+  dropout: 0.05
+  train_text_encoder: false
+  text_encoder_rank: 4
+  text_encoder_alpha: 4
+
+training:
+  output_dir: checkpoints/poem_ink_lora
+  seed: 42
+  train_batch_size: 1
+  gradient_accumulation_steps: 4
+  max_train_steps: 1200
+  learning_rate: 0.0001
+  lr_scheduler: cosine
+  lr_warmup_steps: 100
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_weight_decay: 0.01
+  adam_epsilon: 0.00000001
+  max_grad_norm: 1.0
+  mixed_precision: fp16
+  weight_dtype: fp16
+  gradient_checkpointing: true
+  enable_xformers: false
+  checkpointing_steps: 300
+  num_workers: 0

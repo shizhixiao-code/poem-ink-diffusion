@@ -1,0 +1,21 @@
+title: 山居秋暝
+poem: 空山新雨后，天气晚来秋。明月松间照，清泉石上流。
+output_dir: outputs/grid_search
+style_preset: ink
+extra_style: "mist, empty space, elegant shan shui composition"
+negative_prompt: null
+width: 512
+height: 512
+guidance_scales: [5.5, 7.5, 9.5]
+num_inference_steps: [25, 35, 45]
+seeds: [42, 123]
+
+pipeline:
+  model_id: stable-diffusion-v1-5/stable-diffusion-v1-5
+  dtype: auto
+  device: auto
+  lora_path: null
+  lora_scale: 0.85
+  enable_xformers: false
+  cpu_offload: false
+  disable_safety_checker: false

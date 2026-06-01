@@ -1,0 +1,27 @@
+# CUDA-enabled PyTorch should match your driver/CUDA version.
+# Example for CUDA 12.1:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1
+torchvision>=0.16
+
+accelerate==0.33.0
+diffusers==0.30.3
+transformers==4.44.2
+peft==0.12.0
+safetensors>=0.4.3
+hf_xet>=1.5.0
+
+pandas>=2.0
+pyarrow>=14.0
+numpy>=1.24
+scikit-learn>=1.3
+datasets==2.21.0
+Pillow>=10.0
+PyYAML>=6.0
+tqdm>=4.66
+matplotlib>=3.8
+gradio>=4.40
+pytest>=8.0
+
+# Optional but useful on RTX 3090. Install only if it matches your CUDA/PyTorch.
+# xformers
